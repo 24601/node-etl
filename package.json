@@ -17,7 +17,7 @@
     "bluebird": "~3.5.0",
     "csv-parser": "~1.8.0",
     "duplexer3": "^0.1.4",
-    "moment": "~2.21.0",
+    "moment": "~2.31.0",
     "streamz": "~1.8.10"
   },
   "devDependencies": {
@@ -27,6 +27,6 @@
     "pg": "~6.2.3",
     "pg-query-stream": "~1.0.0",
     "tap": "^14.6.9",
-    "url-js": "^0.2.5"
+    "url-js": "^2.1.0"
   }
 }
